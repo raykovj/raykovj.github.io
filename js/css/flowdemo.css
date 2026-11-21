@@ -617,9 +617,11 @@ label {
 	row-gap: 8px;
 }
 .settings-footer-1 {
-	margin: 6px 0 0 0;
+	margin: 62px 0 0 0;
 }
-	
+.settings-footer-2 {
+	margin: 276px 0 0 0;
+}
 .settings-footer-3 {
 	margin: 24px 0 0 0;
 }

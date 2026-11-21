@@ -345,7 +345,7 @@
         <div id="settingsTabId" >
             <ul>
                 <li><a href="#settingsTabId-1">General</a></li>
-                <!--<li><a href="#settingsTabId-2">Node Size</a></li>-->
+                <li><a href="#settingsTabId-2">ERDs</a></li>
                 <li><a href="#settingsTabId-3">Colors</a></li>
                 <li><a href="#settingsTabId-4">Node Icons</a></li>
                 <!--<li><a href="#settingsTabId-5">Database</a></li>-->
@@ -356,7 +356,6 @@
 
                 <div class="settingsMainGrid">
                     <div class="settings-entry" style="margin: 4px 0 0 4px; grid-column: 1/span 4;">Edit / View Mode:</div>
-                    <!--<div class="settings-entry" style="margin: 4px 0 0 4px; grid-column: 5/span 4;">Paging Style:</div>-->
                     <div class="settings-entry" style="margin: 4px 0 0 4px; grid-column: 5/span 4;">Flow Direction:</div>
                 </div>
                 <div class="settings-controls settingsMainGrid">
@@ -364,11 +363,6 @@
                     <label for="btnEditAllId" style="vertical-align:baseline; margin: 0 0 0 4px;" >Edit</label>
                     <input type="radio" id="btnViewOnlyId" name="editMode" style="margin: 0 4px 0 0; width: 18px; height: 18px;">
                     <label for="btnViewOnlyId" style="vertical-align:baseline;  margin: 0 0 0 4px;">View Only</label>
-
-                    <!--<input type="radio" id="btnFlowchartId" name="pagingStyle" style="margin: 0 4px 0 0;">-->
-                    <!--<label for="btnFlowchartId" style="vertical-align:baseline; margin: 0 0 0 4px;" >Single</label>-->
-                    <!--<input type="radio" id="btnFlowPagesId" name="pagingStyle" style="margin: 0 4px 0 0;">-->
-                    <!--<label for="btnFlowPagesId" style="vertical-align:baseline;  margin: 0 0 0 4px;" >Multipage</label>-->
 
                     <input type="radio" id="btnVertical" name="flowDir" style="margin: 0 4px 0 0; width: 18px; height: 18px;">
                     <label for="btnVertical" style="vertical-align:baseline; margin: 0 0 0 4px;" >Vertical</label>
@@ -380,32 +374,15 @@
                 <div class="settings-controls settingsFeaturesGrid">
                     <input type="checkbox" id="chkStartEnd" style="margin: 4px 4px 0 0;">
                     <label for="chkStartEnd" style="padding-top: 4px ; " >Add Start/End layers</label>
-                    <!--<input type="checkbox" id="chkShowRefs" name="edRefs" style="margin: 4px 4px 0 0;">-->
-                    <!--<label for="chkShowRefs" style="padding-top: 4px ; " >Show association links</label>-->
 
                     <input type="checkbox" id="chkLeftRight" name="df" style="margin: 4px 4px 0 0;">
                     <label for="chkLeftRight" style="padding-top: 4px ;" >Add Side swim lanes</label>
-                    <!--<input type="checkbox" id="chkShowIconsId" name="showIcons" style="margin: 4px 4px 0 0;">-->
-                    <!--<label for="chkShowIconsId" style="padding-top: 4px ;" >Show node icons</label>-->
 
                     <input type="checkbox" id="chkHideNamesId" name="hideNames" style="margin: 4px 4px 0 0;">
                     <label for="chkHideNamesId" style="padding-top: 4px ; " >Hide node names</label>
-                    <!--<input type="checkbox" id="chkShowBorders" name="borders" style="margin: 4px 4px 0 0;">-->
-                    <!--<label for="chkShowBorders" style="padding-top: 4px ; " >Show node borders</label>-->
 
                     <input type="checkbox" id="chkShowBottomMsgs" name="borders" style="margin: 4px 4px 0 0;">
                     <label for="chkShowBottomMsgs" style="padding-top: 4px ; " >Show info messages at the bottom</label>
-                    <!--<input type="checkbox" id="chkCompressContentView" name="borders" style="margin: 4px 4px 0 0;">-->
-                    <!--<label for="chkCompressContentView" style="padding-top: 4px ; " >Compress Content Views</label>-->
-                </div>
-
-                <div class="settings-entry" style="margin: 4px 0 0 4px;">Database ERDs Features:</div>
-                <div class="settings-controls settingsFeaturesGrid">
-                    <input type="checkbox" id="chkCollapseTables" style="margin: 4px 4px 0 0;">
-                    <label for="chkCollapseTables" style="padding-top: 8px ; " >Collapse DB tables to max rows</label>
-
-                    <input type="number" id="spinnerCollapseId" min="8" max="20" value="10" step="1" class="spinnerStyle">
-                    <label for="spinnerCollapseId" class="spinner-collapse" >Max DB tables rows to display</b></label>
                 </div>
 
                 <div class="settings-entry" style="margin: 4px 0 0 4px;">Flowchart Features:</div>
@@ -445,43 +422,33 @@
                 <div class="settings-footer-1"></div>
                 <div>
                     <span style="padding: 0 0 0 4px; ">
-                        <b>*</b> &nbsp;Choose the initial grid only, the grid can be modified later from the canvas context menus</span>
+                        <b>*</b> &nbsp;Choose the initial grid only, later the grid can be modified from the canvas context menus</span>
                 </div>
             </div>
 
-            <!--<div id="settingsTabId-2">-->
-                <!--<div class="settings-entry">Start / End</div>-->
-                <!--<div class="settings-controls">-->
-                    <!--<input type="text" id="spinnerSEWidthId" class="spinnerStyle" readonly>-->
-                    <!--<label for="spinnerSEWidthId" class="spinner-label" style="margin-right: 10px;" >Width (px)</label>-->
-                    <!--<input type="text" id="spinnerSEHeightId" class="spinnerStyle" readonly>-->
-                    <!--<label for="spinnerSEHeightId" class="spinner-label">Height (px)</label>-->
-                    <!--<button id="dmsSEDefId" class="prefs-button prefs-dms-button-def">Use Defaults</button>-->
-                <!--</div>-->
+            <div id="settingsTabId-2">
+                <div class="settingsFeaturesGrid">
+                    <div class="settings-entry" style="margin: 4px 0 0 4px; grid-column: 1/span 4;">
+                        Nodes Positioning On Schema Import:</div>
+                </div>
+                <div class="settings-controls settingsFeaturesGrid">
+                    <input type="radio" id="btnGaussianId" name="positionMode" style="margin: 0 4px 0 0; width: 18px; height: 18px;">
+                    <label for="btnGaussianId" style="vertical-align:baseline; margin: 0 0 0 4px;" >Gaussian</label>
+                    <input type="radio" id="btnSequentialId" name="positionMode" style="margin: 0 4px 0 0; width: 18px; height: 18px;">
+                    <label for="btnSequentialId" style="vertical-align:baseline;  margin: 0 0 0 4px;">Sequential</label>
+                </div>
 
-                <!--<div class="settings-entry">Flow / Side</div>-->
-                <!--<div class="settings-controls">-->
-                    <!--<input type="text" id="spinnerNodeWidthId" class="spinnerStyle" readonly>-->
-                    <!--<label for="spinnerNodeWidthId" class="spinner-label" style="margin-right: 10px;" >Width (px)</label>-->
-                    <!--<input type="text" id="spinnerNodeHeightId" class="spinnerStyle" readonly>-->
-                    <!--<label for="spinnerNodeHeightId" class="spinner-label">Height (px)</label>-->
-                    <!--<button id="dmsFlowDefId" class="prefs-button prefs-dms-button-def ">Use Defaults</button>-->
-                <!--</div>-->
+                <div class="settings-entry" style="margin: 4px 0 0 4px;">Collapse / Expand Large Tables:</div>
+                <div class="settings-controls settingsFeaturesGrid">
+                    <input type="checkbox" id="chkCollapseTables" style="margin: 4px 4px 0 0;">
+                    <label for="chkCollapseTables" style="padding-top: 8px ; " >Collapse DB tables to max rows</label>
 
-                <!--<div class="settings-entry">Decision</div>-->
-                <!--<div class="settings-controls">-->
-                    <!--<input type="text" id="spinnerDecisionWidthId" class="spinnerStyle" readonly>-->
-                    <!--<label for="spinnerDecisionWidthId" class="spinner-label" style="margin-right: 10px;" >Width (px)</label>-->
-                    <!--<input type="text" id="spinnerDecisionHeightId" class="spinnerStyle" readonly>-->
-                    <!--<label for="spinnerDecisionHeightId" class="spinner-label">Height (px)</label>-->
-                    <!--<button id="dmsDecisionDefId" class="prefs-button prefs-dms-button-def">Use Defaults</button>-->
-                <!--</div>-->
+                    <input type="number" id="spinnerCollapseId" min="8" max="20" value="10" step="1" class="spinnerStyle">
+                    <label for="spinnerCollapseId" class="spinner-collapse" >Max DB tables rows to display</b></label>
+                </div>
 
-                <!--<div >-->
-                    <!--<button id="allDmsToDefId" class="prefs-button prefs-all-button">Use All Defaults</button>-->
-                <!--</div>-->
-                <!--<div class="settings-footer-2"></div>-->
-            <!--</div>-->
+                <div class="settings-footer-2"></div>
+            </div>
 
             <div id="settingsTabId-3" style="height: 100%; ">
 
