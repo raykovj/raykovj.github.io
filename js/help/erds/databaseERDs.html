@@ -18,10 +18,16 @@
         entities are modeled as links between the nodes.</p><br>
     <p><b>JDElite Data Modeler</b> supports the relational databases <b>SQL Server</b>, <b>Oracle</b>, <b>MySQL</b>,
         <b>MariaDB</b>, <b>PostgreSQL</b>, <b>DB2</b>, and <b>SQLite</b>.</p><br>
-    <p>The ERD internal model, created in <b>JDElite Data Modeler</b>, is in <b>JSON</b> format. The ER diagram
-        can be <b>exported</b> to a <b>SQL</b> script of the specific database schema.
-        Vice versa, a database <b>SQL</b> schema script can be <b>imported</b> to <b>JDElite Data Modeler</b>,
-        parsed to a <b>JSON</b> diagram model, visualized and modified as needed.</p><br>
+
+    <p>The ERD internal model, created in <b>JDElite Data Modeler</b>, is in <b>JSON</b> format.
+        A database <b>SQL</b> schema script can be <b>imported</b> to <b>JDElite Data Modeler</b>,
+        parsed to a <b>unified JSON</b> diagram model, visualized and modified as needed.
+        Vice versa, the ER diagram
+        can be <b>exported</b> to a <b>SQL</b> script with enforcing the specific database schema rules.</p>
+
+    <p><b>NOTE: </b> The diagram model of an imported SQL schema is only temporary in memory
+        and cannot be edited until it is saved to the disk. </p><br>
+
     <p>Database tables contain <b>records</b> (table <b>rows</b>) and <b>columns</b>. A table record is an instance of the
         represented entity. For example, the records in
         the <b>CUSTOMER</b> table below are instances of the <b>customer</b> entity and each record corresponds to a
