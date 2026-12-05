@@ -4,14 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="libs/jquery-ui/jquery-ui-1.14.1/jquery-ui.theme.css" type="text/css" />
-    <link rel="stylesheet" href="libs/jquery-ui/jquery-ui-1.14.1/jquery-ui.css" type="text/css" />
-    <link rel="stylesheet" href="js/css/flowdemo.css" type="text/css" />
+    <link rel="stylesheet" href="/libs/jquery-ui/jquery-ui-1.14.1/jquery-ui.css" type="text/css" />
+    <link rel="stylesheet" href="/libs/jquery-ui/jquery-ui-1.14.1/jquery-ui.theme.css" type="text/css" />
+    <link rel="stylesheet" href="/libs/spectrum/spectrum.css" type="text/css" />
+    <link rel="stylesheet" href="/css/flowdemo.css" type="text/css" />
+    <script src="/libs/requirejs/require.js" data-main="requirejs.config"></script>
 
-    <script data-main="js/flowdemo" src="libs/require/require.js"></script>
-    <link rel="stylesheet" href="libs/spectrum/spectrum.css"  type="text/css"/>
-
-    <title>JDElite Database Modeler</title>
+    <title>JDElite Data Modeler</title>
 
 </head>
 
@@ -154,10 +153,17 @@
                 </div>
             </div>
             <div class="titlePageBottom"></div>
-            <!-- CANVAS -->
+
+            <!-- MAIN CANVAS -->
             <canvas id="canvasId" class="main-canvas" tabindex="0" draggable="true"
                     data-bind="visible: isCanvasVisible()">
             </canvas>
+
+            <!--INTERACTION CANVAS-->
+            <canvas id="fgCanvasId" class="fg-canvas" tabindex="0" draggable="true">
+                <!--data-bind="visible: isFGCanvasVisible()">-->
+            </canvas>
+
         </div>
 
         <!--<div id="topProgressId" class="progressBar-settings progressBarShow" data-bind="visible: isProgressBarVisible()" >-->
@@ -1832,6 +1838,6 @@
 
 <!--<div id="startHereId" class="startHereHTip" data-bind="visible: startHereVisible()"></div>-->
 
-</body>
 
+</body>
 </html>

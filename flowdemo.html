@@ -154,10 +154,17 @@
                 </div>
             </div>
             <div class="titlePageBottom"></div>
-            <!-- CANVAS -->
+
+            <!-- MAIN CANVAS -->
             <canvas id="canvasId" class="main-canvas" tabindex="0" draggable="true"
                 data-bind="visible: isCanvasVisible()">
             </canvas>
+
+             <!--INTERACTION CANVAS-->
+            <canvas id="fgCanvasId" class="fg-canvas" tabindex="0" draggable="true">
+                    <!--data-bind="visible: isFGCanvasVisible()">-->
+            </canvas>
+
         </div>
 
         <!--<div id="topProgressId" class="progressBar-settings progressBarShow" data-bind="visible: isProgressBarVisible()" >-->
